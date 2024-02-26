@@ -16,3 +16,6 @@ Plan lector: OJOS SIN RAZÓN, UNA LÁGRIMA QUE NO LE HABÍA PRODUCIDO EL ALIVIO 
 
 Plan lector: LOS DIENTES DE CUJO HABÍA APRESADO. POSTERIORMENTE DE LA CAMISA DEL HOMBRE ARAÑA DE TED.
 
+26-02-2024
+
+Plan Lector: Tad había introducido sus pequeñas manos en la boca de Cujo como si fuera un dentista. El dentista mas pequeño del mundo, en eso su padre lo vió angustiado pero a la vez con calma ya que se veía algo perturbador y a la vez una escena tierna entre cujo y su pequeño hijo Tad.
